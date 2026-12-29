@@ -1,4 +1,4 @@
-# Analise de vendas olist: e-commerce Olist
+# Analise de vendas: e-commerce Olist
 Projeto de análise de dados com SQL (SQLite) e Power BI.
 
 ![Dashboard](dashboard.png)
